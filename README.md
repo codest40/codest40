@@ -30,8 +30,9 @@ Therefore, my understanding of a healthy system is defined by its reliability, n
 ### Experiences
 - KUBAPP — Kubernetes Developer Platform
 
-A self-service Kubernetes platform that automates application onboarding, configuration validation, runtime-aware CI/CD, security and dependency checks, containerization, infrastructure provisioning, and GitOps-based deployment. Extended the platform with operational monitoring to provide visibility into application health, dependencies, and runtime behaviour across the delivery lifecycle. 
-https://github.com/codest40/kubapp_internal_platform
+- A self-service Kubernetes platform that automates application onboarding, configuration validation, runtime-aware CI/CD, security and dependency checks, containerization, infrastructure provisioning, and GitOps-based deployment. Extended the platform with operational monitoring to provide visibility into application health, dependencies, and runtime behaviour across the delivery lifecycle.
+  
+- [Kubapp MVP](https://github.com/codest40/kubapp_internal_platform)
 
 
 
