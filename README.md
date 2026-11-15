@@ -32,7 +32,7 @@ Therefore, my understanding of a healthy system is defined by its reliability, n
 
 - A self-service Kubernetes platform that automates application onboarding, configuration validation, runtime-aware CI/CD, security and dependency checks, containerization, infrastructure provisioning, and GitOps-based deployment. Extended the platform with operational monitoring and AI integrated security analysis to provide visibility into application health, dependencies, and runtime behaviour across the delivery lifecycle.
   
-- [Kubapp Platform](https://github.com/codest40/kubapp_internal_platform)
+ [Kubapp Platform](https://github.com/codest40/kubapp_internal_platform)
 
 
 
