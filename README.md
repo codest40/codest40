@@ -4,7 +4,7 @@ I'm a Platform and DevOps Engineer building Kubernetes-based developer platforms
 
 ---
 
-## What I Do
+## My Scope
 
 - **Application Delivery & Packaging** — building automated workflows that validate, test, build, package, and containerize applications into reproducible deployable artifacts.
 - **Kubernetes & Platforms** — designing standardized environments that make applications easier to dockerize, test, deploy, operate, and scale.
