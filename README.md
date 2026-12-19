@@ -7,7 +7,7 @@ I'm a Platform and DevOps Engineer building Kubernetes-based developer platforms
 ## My Scope
 
 - **Application Delivery & Packaging** — building automated workflows that validate, test, build, package, and containerize applications into reproducible deployable artifacts.
-- Security Engineering — integrating shift-left security practices and tools, configuration validation, dependency analysis, and automated security checks into infrastructure and software delivery workflows. Sonarqube, Checkov, Trivy, Gitleak.
+- **Security Engineering** — integrating shift-left security practices and tools, configuration validation, dependency analysis, and automated security checks into infrastructure and software delivery workflows. Sonarqube, Checkov, Trivy, Gitleak.
 - **Kubernetes & Platforms** — designing standardized environments that make applications easier to dockerize, test, deploy, operate, and scale.
 - **Infrastructure & Cloud** — Using Terraform, Ansible to build reproducible infrastructure and automated environments that provide a reliable foundation for workloads.
 - **Observability** — building metrics, monitoring, and operational signals that make system behaviour visible and explainable. Prometheus, Grafana.
