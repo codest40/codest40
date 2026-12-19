@@ -42,6 +42,6 @@ A self-service AWS EKS platform that automates multiple application onboarding, 
 
 I'm interested in engineering problems involving **cloud infrastructure, application delivery, platform engineering, reliability, distributed systems, observability, and AI automation**.
 
-**Email:** aniokemark@gmail.com
+**Email:** (aniokemark@gmail.com)
 
-**LinkedIn:** linkedin.com/in/anioke-mark-7a0373237
+**LinkedIn:** (linkedin.com/in/anioke-mark)
